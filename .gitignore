@@ -1,0 +1,18 @@
+# Maven build output
+target/
+
+# Database files
+*.db
+*.db-journal
+
+# Local tools and JVM setups
+.tools/
+setup_tools.sh
+
+# IDE files
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+*.log
